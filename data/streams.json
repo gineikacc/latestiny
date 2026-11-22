@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-11-22T00:02:06.784Z",
+  "updatedAt": "2026-11-22T06:42:27.764Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2011,7 +2011,7 @@
     {
       "id": "kick-139458767",
       "start": "2026-11-21T22:37:49.000Z",
-      "duration": null,
+      "duration": 22387,
       "title": "chillin' like a villain",
       "source": "kick"
     }
