@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-11-24T05:31:44.327Z",
+  "updatedAt": "2026-11-29T01:04:12.047Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2027,6 +2027,13 @@
       "start": "2026-11-23T19:10:00.000Z",
       "duration": 26731,
       "title": "chillin' like a villain",
+      "source": "kick"
+    },
+    {
+      "id": "kick-140833984",
+      "start": "2026-11-28T20:10:38.000Z",
+      "duration": 15456,
+      "title": "just memein' and streamin'",
       "source": "kick"
     }
   ]
