@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-02T01:52:20.569Z",
+  "updatedAt": "2026-12-02T23:42:39.410Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2047,6 +2047,13 @@
       "id": "kick-141367321",
       "start": "2026-12-01T17:08:02.000Z",
       "duration": 31107,
+      "title": "chillin' breh",
+      "source": "kick"
+    },
+    {
+      "id": "kick-141579556",
+      "start": "2026-12-02T19:20:13.000Z",
+      "duration": null,
       "title": "chillin' breh",
       "source": "kick"
     }
