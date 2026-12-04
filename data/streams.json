@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-04T11:09:45.236Z",
+  "updatedAt": "2026-12-04T19:42:47.458Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2062,6 +2062,13 @@
       "start": "2026-12-03T19:52:56.000Z",
       "duration": 27742,
       "title": "Jensen Testimony | Supreme Court AR-15 arguments | Other memes",
+      "source": "kick"
+    },
+    {
+      "id": "kick-141948090",
+      "start": "2026-12-04T19:31:55.000Z",
+      "duration": null,
+      "title": "Supreme Court AR-15 arguments | Other memes",
       "source": "kick"
     }
   ]
