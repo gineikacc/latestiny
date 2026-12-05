@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-05T02:05:46.138Z",
+  "updatedAt": "2026-12-05T18:58:03.762Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2069,6 +2069,13 @@
       "start": "2026-12-04T19:31:55.000Z",
       "duration": 21208,
       "title": "Supreme Court AR-15 arguments | Other memes",
+      "source": "kick"
+    },
+    {
+      "id": "kick-142140889",
+      "start": "2026-12-05T18:33:46.000Z",
+      "duration": null,
+      "title": "bing chilling! streamin' and memein'",
       "source": "kick"
     }
   ]
