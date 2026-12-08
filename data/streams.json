@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-07T16:17:49.118Z",
+  "updatedAt": "2026-12-08T05:17:01.024Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2083,6 +2083,13 @@
       "start": "2026-12-06T21:10:11.000Z",
       "duration": 31169,
       "title": "wow hi | Moderating Zee vs NSE tonight at 9 Eastern",
+      "source": "kick"
+    },
+    {
+      "id": "kick-142536170",
+      "start": "2026-12-07T20:49:52.000Z",
+      "duration": 20199,
+      "title": "chillin' like a villin'",
       "source": "kick"
     }
   ]
