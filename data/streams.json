@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-08T05:17:01.024Z",
+  "updatedAt": "2026-12-10T05:43:21.914Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2090,6 +2090,13 @@
       "start": "2026-12-07T20:49:52.000Z",
       "duration": 20199,
       "title": "chillin' like a villin'",
+      "source": "kick"
+    },
+    {
+      "id": "kick-142841281",
+      "start": "2026-12-09T15:40:32.000Z",
+      "duration": 17463,
+      "title": "The Arsenal of Liberalism: Livestream at FoFCon 2026",
       "source": "kick"
     }
   ]
