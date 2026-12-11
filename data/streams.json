@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-10T21:24:28.155Z",
+  "updatedAt": "2026-12-11T10:59:50.084Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2109,7 +2109,7 @@
     {
       "id": "kick-143024848",
       "start": "2026-12-10T16:27:19.000Z",
-      "duration": null,
+      "duration": 19312,
       "title": "The Arsenal of Liberalism: Livestream at FoFCon 2026",
       "source": "kick"
     }
