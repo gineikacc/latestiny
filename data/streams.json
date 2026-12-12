@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-11T10:59:50.084Z",
+  "updatedAt": "2026-12-12T04:02:45.696Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2111,6 +2111,13 @@
       "start": "2026-12-10T16:27:19.000Z",
       "duration": 19312,
       "title": "The Arsenal of Liberalism: Livestream at FoFCon 2026",
+      "source": "kick"
+    },
+    {
+      "id": "kick-143267746",
+      "start": "2026-12-11T22:15:06.000Z",
+      "duration": 14501,
+      "title": "boy o boy what a day | Charlie/Nikandros Stuff | Ethan Stuff | Konstantin on Jubilee?",
       "source": "kick"
     }
   ]
