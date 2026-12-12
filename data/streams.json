@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-12T04:02:45.696Z",
+  "updatedAt": "2026-12-12T19:36:02.244Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2118,6 +2118,13 @@
       "start": "2026-12-11T22:15:06.000Z",
       "duration": 14501,
       "title": "boy o boy what a day | Charlie/Nikandros Stuff | Ethan Stuff | Konstantin on Jubilee?",
+      "source": "kick"
+    },
+    {
+      "id": "kick-143423472",
+      "start": "2026-12-12T18:35:35.000Z",
+      "duration": null,
+      "title": "Short stream until 5:30 ET | Ethan Drama | Other Memes",
       "source": "kick"
     }
   ]
