@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-12T19:36:02.244Z",
+  "updatedAt": "2026-12-13T08:11:24.332Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2123,7 +2123,7 @@
     {
       "id": "kick-143423472",
       "start": "2026-12-12T18:35:35.000Z",
-      "duration": null,
+      "duration": 19046,
       "title": "Short stream until 5:30 ET | Ethan Drama | Other Memes",
       "source": "kick"
     }
