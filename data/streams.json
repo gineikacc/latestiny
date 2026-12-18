@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-18T02:46:16.190Z",
+  "updatedAt": "2026-12-18T20:06:57.042Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2160,6 +2160,13 @@
       "start": "2026-12-17T18:15:03.000Z",
       "duration": 25236,
       "title": "Catchin' up on the memes",
+      "source": "kick"
+    },
+    {
+      "id": "kick-144485588",
+      "start": "2026-12-18T19:34:44.000Z",
+      "duration": null,
+      "title": "Ethan Memes | Other stuff wow",
       "source": "kick"
     }
   ]
