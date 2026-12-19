@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-19T02:40:16.738Z",
+  "updatedAt": "2026-12-19T18:50:04.958Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2167,6 +2167,13 @@
       "start": "2026-12-18T19:34:44.000Z",
       "duration": 23760,
       "title": "Ethan Memes | Other stuff wow",
+      "source": "kick"
+    },
+    {
+      "id": "kick-144647896",
+      "start": "2026-12-19T17:51:44.000Z",
+      "duration": null,
+      "title": "IT'S SATURDAY, SATURDAY, GOTTA GET DOWN ON SATURDAY",
       "source": "kick"
     }
   ]
