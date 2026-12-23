@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-22T01:45:03.660Z",
+  "updatedAt": "2026-12-23T01:21:38.209Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2188,6 +2188,13 @@
       "start": "2026-12-21T19:04:44.000Z",
       "duration": 23094,
       "title": "Streamin' and memein' | Leaving at 8:30 ET",
+      "source": "kick"
+    },
+    {
+      "id": "kick-145204390",
+      "start": "2026-12-22T22:01:08.000Z",
+      "duration": null,
+      "title": "hbomberguy video review oh boy",
       "source": "kick"
     }
   ]
