@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-23T20:41:26.404Z",
+  "updatedAt": "2026-12-24T06:58:40.102Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2200,7 +2200,7 @@
     {
       "id": "kick-145353156",
       "start": "2026-12-23T19:44:22.000Z",
-      "duration": null,
+      "duration": 23279,
       "title": "Chillin' and streamin' :)",
       "source": "kick"
     }
