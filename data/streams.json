@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-25T00:29:54.792Z",
+  "updatedAt": "2026-12-25T23:57:33.699Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2209,6 +2209,13 @@
       "start": "2026-12-24T18:55:22.000Z",
       "duration": 15771,
       "title": "Chillin' and streamin' :)",
+      "source": "kick"
+    },
+    {
+      "id": "kick-145670105",
+      "start": "2026-12-25T20:05:50.000Z",
+      "duration": 11206,
+      "title": "Merry Christmas m80's | Streamin' until 18:30 ET",
       "source": "kick"
     }
   ]
