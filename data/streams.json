@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-27T05:39:01.885Z",
+  "updatedAt": "2026-12-28T02:09:38.632Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2223,6 +2223,13 @@
       "start": "2026-12-26T18:45:53.000Z",
       "duration": 24480,
       "title": "chillin' and streamin'",
+      "source": "kick"
+    },
+    {
+      "id": "kick-146036928",
+      "start": "2026-12-27T22:29:20.000Z",
+      "duration": null,
+      "title": "Maybe vibe-coding a game | chillin' and streamin' LATE",
       "source": "kick"
     }
   ]
