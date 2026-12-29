@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-29T03:07:00.775Z",
+  "updatedAt": "2026-12-29T23:52:53.096Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2237,6 +2237,13 @@
       "start": "2026-12-28T19:16:23.000Z",
       "duration": 24922,
       "title": "US strikes Cuba zzzzz | Vibe Coding Day",
+      "source": "kick"
+    },
+    {
+      "id": "kick-146361315",
+      "start": "2026-12-29T20:56:21.000Z",
+      "duration": null,
+      "title": "if we don't vibecode today I stg...",
       "source": "kick"
     }
   ]
