@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-29T23:52:53.096Z",
+  "updatedAt": "2026-12-30T12:17:52.276Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2242,7 +2242,7 @@
     {
       "id": "kick-146361315",
       "start": "2026-12-29T20:56:21.000Z",
-      "duration": null,
+      "duration": 29373,
       "title": "if we don't vibecode today I stg...",
       "source": "kick"
     }
