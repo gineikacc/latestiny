@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-31T07:37:36.450Z",
+  "updatedAt": "2026-12-31T15:45:27.072Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2256,7 +2256,7 @@
     {
       "id": "kick-146603329",
       "start": "2026-12-31T06:00:44.000Z",
-      "duration": null,
+      "duration": 14128,
       "title": "chillin' and relaxin'",
       "source": "kick"
     }
