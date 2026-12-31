@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2026-12-31T15:45:27.072Z",
+  "updatedAt": "2026-12-31T21:40:59.298Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2258,6 +2258,13 @@
       "start": "2026-12-31T06:00:44.000Z",
       "duration": 14128,
       "title": "chillin' and relaxin'",
+      "source": "kick"
+    },
+    {
+      "id": "kick-146688214",
+      "start": "2026-12-31T20:20:04.000Z",
+      "duration": null,
+      "title": "VIBE CODE: SESSION 3",
       "source": "kick"
     }
   ]
