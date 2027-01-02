@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "source": "kick.com/destiny + kicktracker.net + LWOD archive",
-  "updatedAt": "2027-01-01T22:55:29.202Z",
+  "updatedAt": "2027-01-02T10:16:28.727Z",
   "gaps": [
     "2026-07-10"
   ],
@@ -2270,7 +2270,7 @@
     {
       "id": "kick-146851527",
       "start": "2027-01-01T21:37:08.000Z",
-      "duration": null,
+      "duration": 24107,
       "title": "bing chillin' | Vibe Codin' Session 4",
       "source": "kick"
     }
